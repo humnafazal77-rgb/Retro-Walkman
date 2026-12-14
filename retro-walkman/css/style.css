@@ -1,0 +1,637 @@
+/* General styles for all pages */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fffaf5;
+  color: #111;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Shared header, navigation and footer */
+header.site-header {
+  background: #0b0b0b;
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7vw;
+  min-height: 84px;
+}
+
+.logo {
+  margin: 0;
+  font-weight: 800;
+  font-size: clamp(1.3rem,3vw,2rem);
+  letter-spacing: -.5px;
+}
+
+nav ul {
+  display: flex;
+  gap: clamp(16px,3vw,44px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a,.logo a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 6px 0;
+  border-bottom: 3px solid transparent;
+}
+
+nav a.on {
+  color: #ff6a13;
+  border-color: #ff6a13;
+}
+
+footer.site-footer {
+  background: #0b0b0b;
+  color: #fff;
+  text-align: center;
+  padding: 22px;
+  font-size: .95rem;
+}
+
+/* Home page banner */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  align-items: center;
+  background: linear-gradient(90deg,#fdeee1,#fbe7d6);
+  overflow: hidden;
+}
+
+.hl {
+  padding: 56px 4vw 56px 7vw;
+}
+
+/* Shared headings and text */
+.eyebrow {
+  color: #d9530f;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: .95rem;
+}
+
+h1 {
+  font-size: clamp(2.2rem,5.5vw,4.2rem);
+  line-height: 1.05;
+  margin: .25em 0 .35em;
+  letter-spacing: -1.5px;
+  font-weight: 800;
+}
+
+h2 {
+  font-size: clamp(1.7rem,3.5vw,2.6rem);
+  line-height: 1.15;
+  margin: 0 0 8px;
+  letter-spacing: -1px;
+  font-weight: 800;
+}
+
+h3 {
+  margin: 6px 0 0;
+}
+
+p {
+  color: #555;
+  font-size: 1.15rem;
+}
+
+/* Home page banner image */
+.hero figure {
+  margin: 0;
+}
+
+.hero img {
+  width: 100%;
+  display: block;
+  -webkit-mask-image: linear-gradient(90deg,transparent,#000 15%);
+  mask-image: linear-gradient(90deg,transparent,#000 15%);
+}
+
+/* Shared buttons */
+.btn {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  background: #d9530f;
+  color: #fff;
+  border: 2px solid #d9530f;
+  border-radius: 8px;
+  padding: 15px 28px;
+  font: inherit;
+  font-weight: 600;
+  font-size: 1.15rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #b94309;
+}
+
+.btn i {
+  font-style: normal;
+}
+
+.btn.out {
+  background: transparent;
+  color: #d9530f;
+}
+
+.btn.out:hover {
+  background: #d9530f;
+  color: #fff;
+}
+
+/* Feature lists used on multiple pages */
+.feats {
+  list-style: none;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  background: #fff;
+  padding: 20px 5vw;
+}
+
+.ft {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 12px 18px;
+  border-right: 1px solid #ddd;
+}
+
+.ft:last-child {
+  border: 0;
+}
+
+.ft strong {
+  display: block;
+  font-size: 1.1rem;
+}
+
+.ft span {
+  color: #555;
+  font-size: .95rem;
+}
+
+.ic {
+  width: 46px;
+  height: 46px;
+  color: #d9530f;
+  flex: none;
+}
+
+/* Image and text layout used on Home, About and product pages */
+.exp {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5vw;
+  align-items: center;
+  padding: 36px 7vw;
+  background: linear-gradient(120deg,#fffaf5 70%,#fbeadb);
+}
+
+.exp.in {
+  padding: 30px 0;
+}
+
+.exp figure {
+  margin: 0;
+}
+
+.rounded {
+  width: 100%;           
+  border-radius: 16px;
+  display: block;
+}
+
+
+/* Shared page layout */
+.pg {
+  max-width: 1050px;
+  margin: auto;
+  padding: 46px 5vw;
+}
+
+.c {
+  text-align: center;
+}
+
+.lead {
+  margin-top: 0;
+}
+
+/* About page timeline and mission cards */
+.jt {
+  margin-top: 40px;
+}
+
+.journey {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(170px,1fr));
+  gap: 14px;
+  text-align: center;
+  margin-top: 14px;
+}
+
+.journey time,.journey em {
+  display: inline-block;
+  font-style: normal;
+  font-weight: 700;
+  border: 1.5px solid #d9530f;
+  color: #d9530f;
+  background: #fff;
+  border-radius: 8px;
+  padding: 2px 16px;
+}
+
+.journey p {
+  font-size: 1rem;
+  margin: 8px 0;
+}
+
+.feats.two {
+  border-radius: 12px;
+  margin-top: 30px;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Shop page product cards and prices */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 2px 14px #0001;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #f1e4d6;
+  color: #999;
+  margin-bottom: 6px;
+}
+
+.sm {
+  color: #777;
+  font-size: .9rem;
+}
+
+.price {
+  font-weight: 800;
+  font-size: 1.3rem;
+  margin: 6px 0 10px;
+}
+
+/* Contact page layout and form */
+.cgrid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 36px;
+  align-items: start;
+  margin-top: 20px;
+}
+
+.info .ft {
+  border: 0;
+  padding: 14px 0;
+}
+
+.box {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 2px 14px #0001;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+label {
+  font-weight: 600;
+  font-size: .95rem;
+}
+
+address {
+  font-style: normal;
+}
+
+.info a {
+  color: #555;
+}
+
+input,textarea {
+  font: inherit;
+  padding: 13px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  width: 100%;
+}
+
+.ok {
+  color: #d9530f;
+  min-height: 1.4em;
+  margin-top: 8px;
+}
+
+/* Responsive layout for smaller screens */
+@media(max-width:800px) {
+  .hero,.exp,.cgrid {
+  grid-template-columns: 1fr;
+}
+
+.hl {
+  padding: 36px 7vw 10px;
+}
+
+.ft {
+  border: 0;
+}
+
+.hero figure {
+  margin: 0;
+}
+
+.hero img {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+}
+
+/* Keyboard accessibility */
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: #fff;
+  color: #000;
+  padding: 10px;
+  z-index: 9;
+}
+
+.skip:focus {
+  left: 10px;
+}
+
+:focus-visible {
+  outline: 3px solid #ff6a13;
+  outline-offset: 2px;
+}
+
+button.btn {
+  font-family: inherit;
+}
+
+.pg header p {
+  margin: 0;
+}
+
+.pg>header .eyebrow {
+  margin-bottom: 0;
+}
+
+@media (max-width: 480px) {
+  nav ul {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .feats.two {
+    grid-template-columns: 1fr;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ic {
+  object-fit: contain;
+}
+
+
+/* About page design */
+.about-page .pg {
+  max-width: 1250px;
+  padding: 40px 30px;
+}
+
+.about-page .pg > header {
+  padding: 20px 0 35px;
+}
+
+.about-page .exp {
+  background: #fbe7d6;
+  padding: 30px;
+  gap: 40px;
+  border-radius: 18px;
+}
+
+.about-page .exp img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+
+}
+
+.about-page .exp p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.about-page .journey {
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.about-page .journey li {
+  background: white;
+  border-top: 4px solid #d9530f;
+  border-radius: 10px;
+  padding: 24px 15px;
+  box-shadow: 0 3px 12px #0001;
+}
+
+.about-page .journey time,
+.about-page .journey em {
+  font-size: 25px;
+  border: none;
+}
+
+.about-page .feats.two {
+  background: none;
+  padding: 0;
+  gap: 20px;
+}
+
+.about-page .feats.two .ft {
+  background: #fbe7d6;
+  border: none;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.about-page .ft strong {
+  font-size: 20px;
+}
+
+.about-page .about-end {
+  background: #171717;
+  color: white;
+  padding: 45px 20px;
+}
+
+.about-page .about-end p {
+  color: #fbe7d6;
+}
+
+@media (max-width: 800px) {
+  .about-page .exp img {
+    height: auto;
+  }
+  .about-page .feats.two {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Shop page design */
+.shop-page {
+  max-width: 1280px;
+  padding: 35px 5vw;
+}
+.shop-intro {
+  background: #fbe7d6;
+  padding: 40px 20px;
+  border-radius: 16px;
+}
+.shop-grid {
+  gap: 25px;
+}
+.shop-grid .card {
+  padding: 20px;
+  border: 1px solid #eadbce;
+}
+.shop-grid .card img {
+  height: 280px;
+  object-fit: contain;
+}
+.shop-grid .card h3 {
+  font-size: 24px;
+}
+.shop-grid .sm {
+  color: #b94309;
+  margin: 4px 0;
+}
+.shop-description {
+  font-size: 16px;
+  margin: 8px 0;
+}
+.shop-grid .price {
+  margin-top: auto;
+  padding-top: 12px;
+}
+.shop-grid .btn {
+  justify-content: center;
+}
+.shop-page .feats {
+  border-radius: 14px;
+  margin-top: 20px;
+  padding: 20px;
+}
+.shop-bottom {
+  background: #171717;
+  color: white;
+  padding: 40px 20px;
+}
+.shop-bottom p {
+  color: #eee;
+}
+@media (max-width: 600px) {
+  .shop-grid {
+    grid-template-columns: 1fr;
+  }
+  .shop-grid .card img {
+    height: 230px;
+  }
+}
+
+.shop-grid .card h2 {
+  font-size: 24px;
+  margin: 8px 0 0;
+}
+.shop-grid .card img {
+  background: #f8eee4;
+}
+/* Individual product pages after View Product */
+.product-page {
+  max-width: 1200px;
+}
+.product-back {
+  color: #b94309;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.product-page .exp {
+  background: none;
+  gap: 40px;
+}
+.product-page .exp img {
+  height: 420px;
+  object-fit: contain;
+  background: #fbe7d6;
+}
+.product-page h1 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+.product-page .price {
+  font-size: 28px;
+  color: #111;
+}
+.product-features {
+  background: #fbe7d6;
+  border-radius: 16px;
+  padding: 28px 20px;
+  margin-top: 20px;
+}
+.product-features .feats {
+  background: none;
+  padding: 12px 0 0;
+}
+.product-features .ft {
+  flex-direction: column;
+  border: none;
+}
+@media (max-width: 800px) {
+  .product-page .exp img {
+    height: 300px;
+  }
+}
