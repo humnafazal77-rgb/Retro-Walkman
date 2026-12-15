@@ -1,8 +1,8 @@
-/* General styles for all pages */
+/* basic styles for all pages */
 * {
   box-sizing: border-box;
 }
-
+/* Background, text color and font of the website */
 body {
   margin: 0;
   background: #fffaf5;
@@ -11,7 +11,7 @@ body {
   line-height: 1.5;
 }
 
-/* Shared header, navigation and footer */
+/*  header, navigation and footer */
 header.site-header {
   background: #0b0b0b;
   color: #fff;
@@ -51,7 +51,7 @@ nav a.on {
   color: #ff6a13;
   border-color: #ff6a13;
 }
-
+/* Footer used on all pages */
 footer.site-footer {
   background: #0b0b0b;
   color: #fff;
@@ -60,7 +60,7 @@ footer.site-footer {
   font-size: .95rem;
 }
 
-/* Home page banner */
+/* Home page */
 .hero {
   display: grid;
   grid-template-columns: 1fr 1.15fr;
@@ -73,7 +73,7 @@ footer.site-footer {
   padding: 56px 4vw 56px 7vw;
 }
 
-/* Shared headings and text */
+/* headings and text */
 .eyebrow {
   color: #d9530f;
   font-weight: 700;
@@ -81,7 +81,7 @@ footer.site-footer {
   text-transform: uppercase;
   font-size: .95rem;
 }
-
+/* Style of the main heading */
 h1 {
   font-size: clamp(2.2rem,5.5vw,4.2rem);
   line-height: 1.05;
@@ -107,7 +107,7 @@ p {
   font-size: 1.15rem;
 }
 
-/* Home page banner image */
+/* Home page and image */
 .hero figure {
   margin: 0;
 }
@@ -119,7 +119,7 @@ p {
   mask-image: linear-gradient(90deg,transparent,#000 15%);
 }
 
-/* Shared buttons */
+/* buttons */
 .btn {
   display: inline-flex;
   gap: 10px;
@@ -154,7 +154,7 @@ p {
   color: #fff;
 }
 
-/* Feature lists used on multiple pages */
+/* Feature lists in a grid */
 .feats {
   list-style: none;
   margin: 0;
@@ -193,7 +193,7 @@ p {
   flex: none;
 }
 
-/* Image and text layout used on Home, About and product pages */
+/* Image and text layout used on Home, about and product pages */
 .exp {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -218,7 +218,7 @@ p {
 }
 
 
-/* Shared page layout */
+/* page layout */
 .pg {
   max-width: 1050px;
   margin: auto;
@@ -233,7 +233,7 @@ p {
   margin-top: 0;
 }
 
-/* About page timeline and mission cards */
+/* About page timeline  */
 .jt {
   margin-top: 40px;
 }
@@ -270,7 +270,7 @@ p {
   grid-template-columns: 1fr 1fr;
 }
 
-/* Shop page product cards and prices */
+/* Shop page product  and prices */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
@@ -388,7 +388,7 @@ input,textarea {
 
 }
 
-/* Keyboard accessibility */
+/* Keyboard */
 .skip {
   position: absolute;
   left: -999px;
